@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Monitor - Modelo X</title>
+
+  <style>
+    /* --- FORMULARIO --- */
+    .form-container {
+      max-width: 80vw;
+      font-size: 18px;
+      font-family: inherit;
+      color: #ffffff;
+      box-sizing: border-box;
+      border-radius: 10px;
+      box-shadow: 0px 0px 3px rgba(255, 255, 255, 0.084), 0px 2px 3px rgba(0, 0, 0, 0.168);
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+    .form-container button:active { scale: 0.95; }
+    .form-container .logo-container { text-align: center; font-weight: 600; font-size: 18px; margin-bottom: 15px;}
+    .form-container .form { display: flex; flex-direction: column; }
+    .form-container .form-group { display: flex; flex-direction: column; gap: 2px; }
+    .form-container .form-group label { display: block; margin-bottom: 5px; }
+
+    .form-container .form-group input {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-family: inherit;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .form-container .form-submit-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: inherit;
+      color: #fff;
+      background-color: #212121;
+      border: none;
+      width: 100%;
+      padding: 12px 16px;
+      font-size: inherit;
+      margin: 12px 0;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    .form-container .form-submit-btn:hover { background-color: #313131; }
+    .form-container .link { color: #1778f2; text-decoration: none; }
+    .form-container .signup-link { align-self: center; font-weight: 500; text-align:center; }
+
+    /* --- GLOBAL --- */
+    body {
+      background-image: url(fondo_claro.jpg);
+      background-size: cover;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .specs-container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.9);
+      border-radius: 10px;
+      line-height: 1.6;
+      box-shadow: 0px 4px 6px rgba(255, 255, 255, 0.3);
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header style="display:flex; align-items:center; justify-content:flex-start; background-color:#f36f21; padding:20px;">
+    <img src="PcComponentes.png" alt="Logo PCComponentes" style="height:60px;">
+    <button style="background-color:white; color:#f36f21; border:none; padding:10px 20px; margin-left:20px; font-weight:bold; cursor:pointer; border-radius:5px;">
+      Iniciar sesión
+    </button>
+  </header>
+
+  <div style="max-width: 1000px; margin:auto; padding:20px;">
+    <button id="themeToggle">Cambiar tema</button>
+  </div>
+
+  <div style="max-width:1000px; margin:auto; padding:20px;">
+    <img src="monitor.jpg" alt="Monitor MSI 27 pulgadas" style="width:60%; height:auto; margin: 10px;">
+
+    <div style="background-color: #f36f21; padding: 15px; color: rgb(0, 0, 0); border-radius: 10px;">
+      <h1 style="margin-top:0;">MONITOR MSI 27'' 4K</h1>
+      <h2 style="margin-bottom:0;">Especificaciones:</h2>
+    </div>
+  </div>
+
+  <div class="specs-container">
+    <ul>
+      <li><b>Tamaño de pantalla:</b> 27″ – 32″</li>
+      <li><b>Tipo de panel:</b> IPS / VA</li>
+      <li><b>Resolución:</b> QHD (2560 x 1440) / 4K (3840 x 2160)</li>
+      <li><b>Frecuencia de actualización:</b> 144 Hz (o superior)</li>
+      <li><b>Tiempo de respuesta:</b> 1 ms – 4 ms</li>
+      <li><b>Tecnología de sincronización:</b> G-SYNC Compatible / FreeSync Premium</li>
+      <li><b>Relación de aspecto:</b> 16:9</li>
+      <li><b>Cobertura de color:</b> sRGB ≥ 99%</li>
+      <li><b>HDR:</b> HDR10</li>
+      <li><b>Conectividad:</b> HDMI 2.0 / 2.1, DisplayPort 1.4</li>
+      <li><b>Ajustes de soporte:</b> Inclinación / Altura / Giro</li>
+      <li><b>Bordes:</b> Marco delgado</li>
+      <li><b>Altavoces:</b> Integrados (opcional)</li>
+      <li><b>Consumo energético:</b> Estándar eficiente</li>
+      <li><b>Garantía:</b> Conforme a fabricante</li>
+    </ul>
+  </div>
+
+  <div class="form-container">
+    <div class="logo-container">
+      Forgot Password
+    </div>
+
+    <form class="form">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="Enter your email" required="">
+      </div>
+
+      <button class="form-submit-btn" type="submit">Send Email</button>
+    </form>
+
+    <p class="signup-link">
+      We don't have stock, We will notify you when it were available.
+      <a href="#" class="signup-link link"> Sign up now</a>
+    </p>
+  </div>
+
+</body>
+</html>

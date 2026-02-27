@@ -1,0 +1,73 @@
+body {
+    background-image: url(fondo.jpg);
+}
+
+input[type="submit"] {
+    background-color: #ff5e00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+input[type="submit"]:hover {
+    background-color: #e04e00;
+    box-shadow: 0 0 35px rgb(111, 0, 255);
+
+}
+
+h2 {
+    color: #e1d9d9;
+    font-family: FontRandome;
+    src: url("Amore-Christmas.otf");
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff5e00;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #ff5f03;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+video {
+    max-width: 100%;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}

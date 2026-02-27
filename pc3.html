@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC3 — PCCOMPONENTES</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body style="font-family: Arial, sans-serif; margin:0; padding:0;">
+
+  <header style="display:flex; align-items:center; justify-content:flex-start; background-color:#f36f21; padding:20px;">
+    <img src="PcComponentes.png" alt="Logo PCComponentes" style="height:60px;">
+    <button style="background-color:white; color:#f36f21; border:none; padding:10px 20px; margin-left:20px; font-weight:bold; cursor:pointer; border-radius:5px;">Iniciar sesión</button>
+    <button id="themeToggle" class="login-btn">Cambiar tema</button>
+  </header>
+
+  <div class="container centered">
+    <div class="product">
+      <div class="product-image">
+        <img src="pc3.png" alt="Monitor Acer Nitro">
+      </div>
+      <div class="product-info">
+        <div class="product-card">
+          <h1>Monitor Acer Nitro KG241YX3BIP 23.8" FHD 200Hz VA</h1>
+          <h2>Especificaciones</h2>
+          <ul class="spec-list">
+            <li>Pantalla VA 23,8" con alto contraste y negros profundos.</li>
+            <li>Resolución FHD y frecuencia de hasta 200 Hz.</li>
+            <li>Tiempo de respuesta rápido y Visual Response Boost.</li>
+            <li>Compatibilidad AMD FreeSync Premium y HDR10.</li>
+            <li>Brillo ~300 cd/m² y ángulos 178°.</li>
+            <li>Reducción de parpadeo para mayor confort visual.</li>
+          </ul>
+
+          <div class="notify-box">
+            <div class="logo-container">Notificar disponibilidad</div>
+            <form class="form" onsubmit="event.preventDefault(); alert('Gracias — te notificaremos por email.');">
+              <label style="color:#fff; font-weight:700;">Correo electrónico
+                <input type="email" name="email" required class="input" placeholder="tu@correo.com">
+              </label>
+              <button class="form-submit-btn" type="submit">Notificarme</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer style="text-align:center; padding:18px; background:#ff5f03; color:#fff; margin-top:28px;">PCCOMPONENTES - Página creada por Carlos y Unai</footer>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - PCCOMPONENTES</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header style="display:flex; align-items:center; justify-content:space-between; background-color:#f36f21; padding:20px; position: sticky; top: 0; z-index: 100; width:100%;">
+    <a href="index.html" style="text-decoration: none;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PcComponentes.png" alt="Logo PCComponentes" style="height:60px;">
+    </a>
+    
+    <div style="display:flex; align-items:center; gap:10px;">
+      <a href="index.html" style="position: fixed; right: 20px; top: 20px; z-index: 101; text-decoration: none;">
+        <button class="button" style="cursor: pointer;" onclick="location.href='index.html'">Inicio</button>
+      </a>
+      <button id="themeToggle" class="login-btn">Cambiar tema</button>
+    </div>
+</header>
+
+<!-- From Uiverse.io by Yaya12085 --> 
+<form class="form">
+    <p class="title">Registro</p>
+    <p class="message">Crea una cuenta para continuar</p>
+        <div class="flex">
+        <label>
+            <input required="" placeholder="" type="text" class="input">
+            <span>Nombre</span>
+        </label>
+
+        <label>
+            <input required="" placeholder="" type="text" class="input">
+            <span>Apellido</span>
+        </label>
+    </div>  
+            
+    <label>
+        <input required="" placeholder="" type="email" class="input">
+        <span>Email</span>
+    </label> 
+        
+    <label>
+        <input required="" placeholder="" type="password" class="input">
+        <span>Contraseña</span>
+    </label>
+    <label>
+        <input required="" placeholder="" type="password" class="input">
+        <span>Confirmar contraseña</span>
+    </label>
+    <button class="submit">CONFIRMAR</button>
+    
+</form>
+
+</body>
+</html>

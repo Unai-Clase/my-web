@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PCCOMPONENTES</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tablasmenu.css">
+    
+    
+</head>
+<body>
+    
+
+<header style="display:flex; align-items:center; justify-content:space-between; background-color:#f36f21; padding:20px; position: sticky; top: 0; z-index: 100; width:100%;">
+    <a href="index.html" style="text-decoration: none;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PcComponentes.png" alt="Logo PCComponentes" style="height:60px;">
+    </a>
+    
+    <a href="index.html" style="position: fixed; right: 20px; top: 20px; z-index: 101; text-decoration: none;">
+    <button class="button" style="cursor: pointer;" onclick="location.href='index.html'">
+</button>
+    </a>
+</header>
+
+<div class="content-container">
+    <div class="welcome-message">
+        <button id="themeToggle">Cambiar tema</button>
+        <h1>¡Bienvenid@!</h1>
+        <p>Has iniciado sesión correctamente en tu cuenta de PCCOMPONENTES.</p>
+    
+    </div>
+    <img src="Menulogin.webp" alt="Tus pedidos" style="width:100%; height:auto; margin:20px 0;">
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Ranking</th>
+                    <th>Usuario</th>
+                    <th>Compras</th>
+                    <th>Gasto Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Carlos</td>
+                    <td>24</td>
+                    <td>9.250 €</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Unai</td>
+                    <td>39</td>
+                    <td>8.700 €</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Javi</td>
+                    <td>35</td>
+                    <td>7.763 €</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Alvaro</td>
+                    <td>34</td>
+                    <td>4.899 €</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Marionela</td>
+                    <td>12</td>
+                    <td>198 €</td>
+           
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <h2 style="text-align:center; margin-top:40px;">LISTA DE DESEOS</h2>   
+    <input id="t">
+    <button id="b">+</button>
+    <ul id="l"></ul>
+    <script src="script.js"></script>
+</div>
+</body>
+</html>

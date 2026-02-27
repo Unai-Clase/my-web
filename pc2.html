@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>PC2</title>
+
+    <style>
+        /* --- ESTILOS DEL FORMULARIO --- */
+        .form-container {
+            max-width: 80vw;
+            font-size: 18px;
+            font-family: inherit;
+            color: #ffffff;
+            box-sizing: border-box;
+            border-radius: 10px;
+            box-shadow: 0px 0px 3px rgba(255, 255, 255, 0.084), 0px 2px 3px rgba(0, 0, 0, 0.168);
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .form-container button:active { scale: 0.95; }
+        .form-container .logo-container { text-align: center; font-weight: 600; font-size: 18px; margin-bottom: 15px;}
+        .form-container .form { display: flex; flex-direction: column; }
+        .form-container .form-group { display: flex; flex-direction: column; gap: 2px; }
+        .form-container .form-group label { display: block; margin-bottom: 5px; }
+
+        .form-container .form-group input {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 6px;
+            font-family: inherit;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        .form-container .form-group input::placeholder { opacity: 0.5; }
+        .form-container .form-group input:focus { outline: none; border-color: #1778f2; }
+
+        .form-container .form-submit-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: inherit;
+            color: #fff;
+            background-color: #212121;
+            border: none;
+            width: 100%;
+            padding: 12px 16px;
+            font-size: inherit;
+            gap: 8px;
+            margin: 12px 0;
+            cursor: pointer;
+            border-radius: 6px;
+            box-shadow: 0px 0px 3px rgba(255, 255, 255, 0.084), 0px 2px 3px rgba(0, 0, 0, 0.168);
+        }
+
+        .form-container .form-submit-btn:hover { background-color: #313131; }
+        .form-container .link { color: #1778f2; text-decoration: none; }
+        .form-container .signup-link { align-self: center; font-weight: 500; text-align: center;}
+        .form-container .signup-link .link { font-weight: 400; }
+        .form-container .link:hover { text-decoration: underline; }
+
+        /* --- ESTILOS GLOBALES --- */
+        body {
+            background-image: url(fondo_claro.jpg);
+            background-size: cover;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .specs-container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.9);
+            border-radius: 10px;
+            line-height: 1.6;
+            box-shadow: 0px 4px 6px rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header style="display:flex; align-items:center; justify-content:flex-start; background-color:#f36f21; padding:20px;">
+        <img src="PcComponentes.png" alt="Logo PCComponentes" style="height:60px;">
+        <button style="background-color:white; color:#f36f21; border:none; padding:10px 20px; margin-left:20px; font-weight:bold; cursor:pointer; border-radius:5px;">
+            Iniciar sesión
+        </button>
+    </header>
+
+    <div style="max-width: 1000px; margin:auto; padding:20px;">
+        <button id="themeToggle">Cambiar tema</button>
+    </div>
+
+    <div style="max-width:1000px; margin:auto; padding:20px;">
+        <img src="pc2.png" alt="Galería de ordenadores" style="width:60%; height:auto; margin: 10px;">
+
+        <div style="background-color: #f36f21; padding: 15px; color: rgb(0, 0, 0); border-radius: 10px;">
+            <h1 style="margin-top: 0;">PcCom Ready V2 Intel Core i5-12400F / 32GB / 1TB SSD / RTX 5060 + Windows 11 Home</h1>
+            <h2 style="margin-bottom: 0;">Especificaciones:</h2>
+        </div>
+    </div>
+
+    <div class="specs-container">
+        <p>
+            Caja: Tempest Lumina ARGB M-ATX Cristal Templado USB 3.0 Negra <br>
+            Fuente de alimentación: Forgeon SI Series PSU 650W 80+ Bronze <br>
+            Procesador: AMD Ryzen 7 5800X 3.8GHz <br>
+            Placa base: ASUS PRIME B550M-A/CSM <br>
+            Disco duro: Kioxia Exceria Plus G3 1TB SSD NVMe PCIe 4.0 <br>
+            Memoria RAM: Kingston FURY Beast DDR4 3200 MHz 32GB 2x16GB CL18 <br>
+            Tarjeta gráfica: GeForce RTX 5060 Ti 16GB <br>
+            Tarjeta de sonido: Integrada <br>
+            Refrigeración CPU: Tempest Frostline Liquid Cooler 240 ARGB <br><br>
+
+            <strong>Conexiones delanteras:</strong><br>
+            USB 3.0 x2 <br>
+            Auricular/Micrófono x1 <br>
+            Encendido/Apagado <br>
+            Reinicio <br>
+            LED <br><br>
+
+            <strong>Conexiones traseras:</strong><br>
+            USB 3.2 Gen 1: 4 <br>
+            USB 3.2 Gen 2: 2 <br>
+            RJ-45: 1 <br>
+            PS/2: 1 <br>
+            VGA: 1 <br>
+            HDMI: 1 <br>
+            DVI-D: 1 <br>
+            Salida auriculares: 1 <br>
+            Micrófono entrada: Sí <br><br>
+
+            Dimensiones: 420 x 216 x 489 mm <br>
+            Sistema operativo: No <br>
+            Equipo totalmente montado y testeado <br>
+            Garantía completa con recogida y entrega en domicilio. <br><br>
+
+            <strong>NOTA:</strong> Los componentes pueden variar según disponibilidad.
+        </p>
+    </div>
+
+    <div class="form-container">
+        <div class="logo-container">
+            Forgot Password
+        </div>
+
+        <form class="form">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email" required="">
+            </div>
+
+            <button class="form-submit-btn" type="submit">Send Email</button>
+        </form>
+
+        <p class="signup-link">
+            We don't have stock, We will notify you when it were available.
+            <a href="#" class="signup-link link"> Sign up now</a>
+        </p>
+    </div>
+
+</body>
+</html>
